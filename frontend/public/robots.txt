@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://worksync-frontend-nine.vercel.app/sitemap.xml

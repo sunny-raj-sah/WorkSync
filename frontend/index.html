@@ -1,18 +1,124 @@
+ 
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+
+    <!-- Responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary SEO -->
+    <title>WorkSync | AI-Powered Project & Task Management Platform</title>
+
+    <meta
+      name="description"
+      content="WorkSync is an AI-powered project and task management platform for teams. Manage projects, assign tasks, track progress with Kanban boards, analyze productivity, and use AI-powered insights."
+    />
+
+    <meta
+      name="keywords"
+      content="WorkSync, AI project management, task management software, team collaboration, project tracking, Kanban board, task assignment, project analytics, AI task assistant, team productivity"
+    />
+
+    <meta name="author" content="Sunny Raj" />
+    <meta name="application-name" content="WorkSync" />
+    <meta name="theme-color" content="#0f172a" />
+
+    <meta name="robots" content="index, follow" />
+    <meta name="googlebot" content="index, follow" />
+
+    <!-- Canonical URL -->
+    <link
+      rel="canonical"
+      href="https://worksync-frontend-nine.vercel.app/"
+    />
+
+    <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="WorkSync is an AI-powered project management platform." />
-    <title>WorkSync - AI-powered project management</title>
+
+    <!-- Open Graph / Facebook / LinkedIn -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="WorkSync" />
+    <meta
+      property="og:title"
+      content="WorkSync | AI-Powered Project & Task Management"
+    />
+    <meta
+      property="og:description"
+      content="Plan projects, manage tasks, collaborate with teams, track productivity, and generate AI-powered project insights with WorkSync."
+    />
+    <meta
+      property="og:url"
+      content="https://worksync-frontend-nine.vercel.app/"
+    />
+    <meta
+      property="og:image"
+      content="https://worksync-frontend-nine.vercel.app/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="WorkSync AI-powered project and task management platform"
+    />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="WorkSync | AI-Powered Project Management"
+    />
+    <meta
+      name="twitter:description"
+      content="Manage projects, collaborate with teams, track tasks, and get AI-powered insights with WorkSync."
+    />
+    <meta
+      name="twitter:image"
+      content="https://worksync-frontend-nine.vercel.app/og-image.png"
+    />
+
+    <!-- Structured Data: Software Application -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "WorkSync",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "description": "An AI-powered project and task management platform for team collaboration, task tracking, project analytics, and AI-powered insights.",
+        "url": "https://worksync-frontend-nine.vercel.app/",
+        "author": {
+          "@type": "Person",
+          "name": "Sunny Raj",
+          "url": "https://portfolio-eight-vert-40.vercel.app/"
+        },
+        "featureList": [
+          "Project Management",
+          "Task Management",
+          "Kanban Boards",
+          "Team Collaboration",
+          "Project Analytics",
+          "AI Project Insights",
+          "AI Task Assistant",
+          "Real-Time Notifications"
+        ]
+      }
+    </script>
+
+    <!-- Theme initialization -->
     <script>
       try {
-        var t = localStorage.getItem('ws-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        var t =
+          localStorage.getItem("ws-theme") ||
+          (matchMedia("(prefers-color-scheme: dark)").matches
+            ? "dark"
+            : "light");
+
         document.documentElement.dataset.theme = t;
       } catch (e) {}
     </script>
   </head>
+
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
