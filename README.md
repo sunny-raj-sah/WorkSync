@@ -1,6 +1,13 @@
-# WorkSync - AI-powered project management
+# WorkSync 
 
 A full-stack MERN app: role-based project and task management, dependency-aware Kanban boards, analytics, and two Groq-powered AI features. Includes light and dark mode.
+
+
+ ## Live Demo
+
+- **Frontend:** [https://worksync-frontend-nine.vercel.app/](https://worksync-frontend-nine.vercel.app/)
+- **API Health Check:** [https://worksync-api.vercel.app/api/health](https://worksync-api.vercel.app/api/health)
+
 
 **Stack:** React 18, React Router 6, Redux Toolkit, Recharts, Vite | Express 4, MongoDB (Mongoose), JWT, Zod | Groq (free tier) for AI.
 
